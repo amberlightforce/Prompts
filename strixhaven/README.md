@@ -59,6 +59,13 @@ Professor Fel, and the Planeswalkers Chandra Nalaar and Ajani Goldmane.
 - **Down to the Lake, Alone** — Witherbloom's Dina leads three grieving
   students against the Devotion, a spirit that preys on grief.
 
+## Build Your Own Adventure
+
+An original choose-your-own-adventure retelling of the arc lives in
+[`adventure/`](adventure/README.md) — three campaigns, branching scenes, and
+multiple complete endings, with every male character reimagined as a trans
+woman. Start at [`adventure/README.md`](adventure/README.md).
+
 ## Related Reading
 
 - [The Legends of Secrets of Strixhaven](https://magic.wizards.com/en/news/magic-story/the-legends-of-secrets-of-strixhaven) — Lauren Bond & Laurel Pratt
